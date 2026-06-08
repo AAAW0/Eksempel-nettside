@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Min Nettside</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: #111827;
+            color: white;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .hero {
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            background: #2563eb;
+            color: white;
+            padding: 14px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+        }
+
+        .services {
+            padding: 80px 50px;
+            background: white;
+        }
+
+        .services h2 {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .cards {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .card {
+            background: #f9fafb;
+            padding: 25px;
+            border-radius: 10px;
+            width: 300px;
+        }
+
+        footer {
+            background: #111827;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>Min Bedrift</h2>
+
+    <nav>
+        <a href="#tjenester">Tjenester</a>
+        <a href="#kontakt">Kontakt</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Velkommen til min nettside</h1>
+    <p>
+        Dette er et eksempel på en moderne nettside laget med HTML og CSS.
+        Du kan tilpasse innhold, farger og bilder slik du ønsker.
+    </p>
+
+    <a href="#kontakt" class="btn">Kontakt oss</a>
+</section>
+
+<section class="services" id="tjenester">
+
+    <h2>Våre tjenester</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Nettsider</h3>
+            <p>Moderne og raske nettsider for bedrifter.</p>
+        </div>
+
+        <div class="card">
+            <h3>Design</h3>
+            <p>Profesjonell design tilpasset din merkevare.</p>
+        </div>
+
+        <div class="card">
+            <h3>Rådgivning</h3>
+            <p>Hjelp til digitale løsninger og vekst.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="kontakt" style="padding:80px 50px; text-align:center;">
+    <h2>Kontakt</h2>
+    <p>E-post: kontakt@minbedrift.no</p>
+</section>
+
+<footer>
+    © 2026 Min Bedrift
+</footer>
+
+</body>
+</html> 
